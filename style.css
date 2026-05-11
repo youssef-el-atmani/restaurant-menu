@@ -1,0 +1,44 @@
+/* Alternative box model */
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/* Reset Padding and margin */
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "Smythe", system-ui;
+}
+/* Overriding Normalize.css h1 margin */
+h1 {
+  margin: 0;
+}
+
+header {
+  max-width: 600px;
+  height: 167px;
+  background-image: url("./images/header-bg-img.png");
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 45px;
+  margin: auto;
+}
+
+h1 {
+  margin-bottom: 9px;
+  font-size: 40px;
+}
+.slogan {
+  font-size: 22px;
+}
